@@ -49,5 +49,3 @@ Not a great day, but atleast some progress was made.
 ![](https://fabricate.hackclub-assets.com/c3035d176e909d0a25694056930f06636a6213ed03929bec3d5c626f927d5be5/image-png/image.png)
 
 **Total time spent: 1h 12m**
----
-
